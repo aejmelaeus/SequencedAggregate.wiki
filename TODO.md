@@ -1,5 +1,7 @@
 - Usage
-- Events vs real time
+- Events vs real time. Other bounded context vs this bounded context.
 - DomainAggregate
 - Apply, RaiseEvent, RegisterTransition
 - Repository
+- Exact Sequence vs. Latest known state
+- Downsides with Event Sourcing => This is no silver bullet! 
